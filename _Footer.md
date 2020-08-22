@@ -1,0 +1,1 @@
+&copy; Copyright Rishu Shrivastava (www.rishushrivastava.com)
