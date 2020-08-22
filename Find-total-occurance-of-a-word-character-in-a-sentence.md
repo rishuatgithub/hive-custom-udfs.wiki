@@ -54,4 +54,8 @@ This results 2 as there are two `is` in the sentence.
 
 - Deployment of the Jar to class path:
 
+![findstroccurances-1](https://github-images-repository.s3.amazonaws.com/custom_hive_udfs/hive-1.png)
+
 - Hive Function Execution:
+
+![findstroccurances-2](https://github-images-repository.s3.amazonaws.com/custom_hive_udfs/hive-2.png)
