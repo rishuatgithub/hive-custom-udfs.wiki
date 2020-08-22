@@ -7,7 +7,7 @@
       
 ## Download
 
-Download the custom UDF jar from [here](https://github.com/rishuatgithub/hive-custom-udfs/wiki/Find-total-occurance-of-a-word-character-in-a-sentence).
+Download the custom UDF jar from [here](https://hive-custom-udfs.s3.amazonaws.com/v1.0.0/target/hive-custom-udfs-1.0.0.jar).
 
 ## Description
 
