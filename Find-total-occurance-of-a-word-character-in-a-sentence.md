@@ -1,4 +1,5 @@
       Plugin Name: FindStrOccurance
+      Package: org.apache.hive.custom.udfs.text.FindStrOccurance
       Status: Active | Released
       Version: v1.0.0
       Author: Rishu Shrivastava
