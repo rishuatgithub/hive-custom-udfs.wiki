@@ -5,6 +5,10 @@
       Author      : Rishu Shrivastava
       Last Updated: August 22, 2020
       
+## Download
+
+Download the custom UDF jar from [here](https://github.com/rishuatgithub/hive-custom-udfs/wiki/Find-total-occurance-of-a-word-character-in-a-sentence).
+
 ## Description
 
 The `FindStrOccurance` is the custom UDFs that counts the total number of matching words in a sentence. This UDF is useful particularly if you are trying to quickly filter out the number of words in a sentence or database columns. 
