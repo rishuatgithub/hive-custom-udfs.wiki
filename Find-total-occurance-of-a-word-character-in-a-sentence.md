@@ -3,10 +3,9 @@
       Status: Active | Released
       Version: v1.0.0
       Author: Rishu Shrivastava
-      Last Updated On: 
+      Last Updated On: Aug 22, 2020
       
 ## Description
-
 
 ## Usage
 
