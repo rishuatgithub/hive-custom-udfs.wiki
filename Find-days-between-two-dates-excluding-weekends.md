@@ -1,7 +1,7 @@
-      Plugin Name: FindStrOccurance
-      Package: org.apache.hive.custom.udfs.text.FindStrOccurance
-      Status: Active | Released
-      Version: v1.0.0
+      Plugin Name: -
+      Package: -
+      Status: Development
+      Version: -
       Author: Rishu Shrivastava
       Last Updated On: Aug 22, 2020
       
