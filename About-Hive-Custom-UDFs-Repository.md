@@ -11,3 +11,8 @@ Hive allows you to extend and create User defined functions (UDFs) by extending 
 
 This repository provides users with a single unified custom user defined binary for an array of plugins and functions. 
 The idea is to solve the work-around-solutions in apache hive UDFs and create a single repository for all the custom udfs.
+
+List of Available Plugins:
+
+- [Find total occurance of a word/character in a sentence]()
+- [Find days between two dates excluding weekends]()
