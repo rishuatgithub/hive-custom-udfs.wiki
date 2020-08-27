@@ -15,4 +15,4 @@ The idea is to solve the work-around-solutions in apache hive UDFs and create a 
 List of Available Plugins:
 
 - [Find total occurance of a word/character in a sentence](https://github.com/rishuatgithub/hive-custom-udfs/wiki/Find-total-occurance-of-a-word-character-in-a-sentence)
-- [Find total days minus the weekends between two dates](https://github.com/rishuatgithub/hive-custom-udfs/wiki/Find-days-between-two-dates-excluding-weekends)
+- [Find total days minus the weekends between two dates](https://github.com/rishuatgithub/hive-custom-udfs/wiki/Find-total-days-minus-the-weekends-between-two-dates)
