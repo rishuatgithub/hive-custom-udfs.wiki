@@ -66,8 +66,12 @@ This results as 5, which is the total number of weekdays between the dates provi
 
 - Deployment of the Jar to class path:
 
-![findstroccurances-1](https://github-images-repository.s3.amazonaws.com/custom_hive_udfs/hive-1.png)
+![Plug2-ss1](https://github-images-repository.s3.amazonaws.com/custom_hive_udfs/plug2-ss1.png)
 
 - Hive Function Execution:
 
-![findstroccurances-2](https://github-images-repository.s3.amazonaws.com/custom_hive_udfs/hive-2.png)
+![Plug2-ss2](https://github-images-repository.s3.amazonaws.com/custom_hive_udfs/plug2-ss2.png)
+
+- Hive Function Execution on a database table:
+
+![Plug2-ss3](https://github-images-repository.s3.amazonaws.com/custom_hive_udfs/plug2-ss3.png)
