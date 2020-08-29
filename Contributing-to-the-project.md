@@ -1,0 +1,1 @@
+We are happy to contribute to the project by creating new hive UDFs or improving the new existing udfs.
