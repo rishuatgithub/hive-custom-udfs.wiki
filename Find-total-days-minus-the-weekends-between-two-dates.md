@@ -5,11 +5,11 @@
       Author      : Rishu Shrivastava
       Last Updated: August 29, 2020
       
-## Download
+## DOWNLOAD
 
 Download the custom UDF jar from [here](https://hive-custom-udfs.s3.amazonaws.com/v1.0.0/target/hive-custom-udfs-1.0.0.jar).
 
-## Description
+## DESCRIPTION
 
 The `DateDiffminusWeekends` is the custom UDFs that finds the difference (in days) between two dates excluding the weekends. This is a spin-off of the original `datediff` user-defined function in hive, which doesn't exclude the weekends from the [datediff](https://cwiki.apache.org/confluence/display/Hive/LanguageManual+UDF#LanguageManualUDF-DateFunctions).
 
@@ -19,24 +19,25 @@ For e.g.
 
 The UDF function returns 5 as its output.
 
-**Note:** The format of the date should be in `yyyy-MM-dd` format. e.g. `2020-01-01` or `2020-05-12`
 
+## USAGE
 
-## Usage
-
-    _FUNC_(sentence/column:String, search_word:String)
+    _FUNC_(ToDate:String, FromDate:String)
 
 - @Input Params: 
-   - sentence/column of type String 
-   - search_word of type string.
-- @Output: An Integer value displaying the total count of occurances.
+   - ToDate: Date in the format `yyyy-MM-dd`
+   - FromDate: Date in the format `yyyy-MM-dd`
+- @Output: An Integer showing the date difference.
 
 
-e.g. `findstroccurance("Hello this is a test sentence","is")`
+e.g. `datediff_minusweekend('2020-08-28','2020-08-23')`
+
+**Note:**
+ - The format of the date should be in `yyyy-MM-dd` format. e.g. `2020-01-01` or `2020-05-12`. Throws `null` if a different format is found.
+ - The ToDate **must be greater or equal** to the FromDate. The UDF will result in `null` if the ToDate is less than the From Date.
 
 
-
-## Deployment
+## DEPLOYMENT
 
 In order to use and plugin the UDFs, follow the below steps:
 
@@ -48,19 +49,20 @@ In order to use and plugin the UDFs, follow the below steps:
 3. Login to Hive SHELL and add the jar to the Hive Classpath and define a function, as below:
         
        $ beeline -u jdbc:hive2://localhost:10000
-       hive> create function findstroccurance as 'org.apache.hive.custom.udfs.text.FindStrOccurance' using JAR 'hdfs:///<path of hdfs directory>/hive-custom-udfs-*.jar';
+       hive> create function datediff_minusweekend as 'org.apache.hive.custom.udfs.dates.DateDiffminusWeekends' using JAR 'hdfs:///<path of hdfs directory>/hive-custom-udfs-*.jar';
 
-    - The name of the function is: findstroccurance
-    - The function Java class is the class path: org.apache.hive.custom.udfs.text.FindStrOccurance
+    - The name of the function is: datediff_minusweekend
+    - The function Java class is the class path: org.apache.hive.custom.udfs.text.DateDiffminusWeekends
     - The HDFS path: It can be any location in HDFS. e.g. /user/cloudera/udfs
 
 4. Use the function in hive
  
-       hive> SELECT findstroccurance("Hello this is a test sentence","is");
+       hive> SELECT datediff_minusweekend('2020-08-29','2020-08-23');
 
-This results 2 as there are two `is` in the sentence.
+This results as 5, which is the total number of weekdays between the dates provided.
 
-## Snapshots
+
+## SNAPSHOTS
 
 - Deployment of the Jar to class path:
 
