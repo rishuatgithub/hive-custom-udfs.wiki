@@ -82,9 +82,9 @@ This results `["1","2"]` which are the id's of the players.
 - Deployment of the Jar to class path:
 ![XMLParser-Deployment-SS01](https://github-images-repository.s3.amazonaws.com/custom_hive_udfs/xmlparser-ss-01.png)
 
-- Querying on Hive CLI
+- Querying XML data from HUE
 ![XMLParser-Hive CLI-Parsing SS02](https://github-images-repository.s3.amazonaws.com/custom_hive_udfs/xmlparser-ss-02.png)
 
-- Querying XML data from HUE
+- Querying on Hive CLI
 ![XMLParser-Hue-XML Parser](https://github-images-repository.s3.amazonaws.com/custom_hive_udfs/xmlparser-ss-03.png)
 
